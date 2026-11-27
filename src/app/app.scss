@@ -1,0 +1,29 @@
+
+.app-wrapper {
+  min-height: 100vh;
+}
+
+.app-sidebar {
+  min-height: 100vh;
+}
+
+.sidebar-brand {
+  padding: 18px;
+  text-align: center;
+}
+
+.brand-link {
+  color: white;
+  text-decoration: none;
+  font-size: 19px;
+}
+
+.app-main {
+  min-height: calc(100vh - 100px);
+}
+
+.app-footer {
+  padding: 15px;
+  background: white;
+  border-top: 1px solid #dee2e6;
+}
